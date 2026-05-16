@@ -1,0 +1,162 @@
+
+=======================
+Depot ID: 1
+Mechanic Hours:60
+Maximum Impact:130
+Selected Tasks:
+TaskID:7a22993b-1e5b-40b2-809f-c963b9b58774,Duration:2,Impact:8
+TaskID:f02fe87a-25ab-4e33-beca-b185e6fbab3e,Duration:2,Impact:8
+TaskID:31555d22-916d-47ba-b0a4-f63572579f6d,Duration:7,Impact:9
+TaskID:f23a57d7-faf2-4334-9e90-1ac92891b991,Duration:2,Impact:7
+TaskID:5024db30-1938-4442-9bfb-d261f5721e6f,Duration:4,Impact:8
+TaskID:293d3796-1eae-41a2-bd54-887b14461d2a,Duration:3,Impact:5
+TaskID:56b61858-fa7a-4c7f-a151-d023bd4af9b8,Duration:2,Impact:5
+TaskID:2d3f2722-ce0a-42fb-9325-8083eb2a2baf,Duration:5,Impact:9
+TaskID:c9d9670c-220e-4d8b-b951-4e198e74ea20,Duration:2,Impact:7
+TaskID:4b7ac313-aa96-4fa0-a8f1-88ca634bfdc7,Duration:8,Impact:9
+TaskID:f84e85c3-75d9-4ea6-b8fb-8132a86699ce,Duration:5,Impact:7
+TaskID:87f8a03a-b66b-4160-9624-4118f8c28b28,Duration:4,Impact:6
+TaskID:b69cd013-ab09-4be3-8f14-7645e038a55a,Duration:6,Impact:10
+TaskID:81b35aa7-1002-4434-aa45-129c3d048ef7,Duration:2,Impact:7
+TaskID:80767306-24f6-46c0-8b21-413c2cc05003,Duration:1,Impact:6
+TaskID:7d376a46-0078-405e-881c-a21e4c10ae37,Duration:1,Impact:10
+TaskID:f4c8637c-2004-422a-9db9-410e6ff03f0e,Duration:4,Impact:9
+
+=======================
+Depot ID: 2
+Mechanic Hours:135
+Maximum Impact:176
+Selected Tasks:
+TaskID:7a22993b-1e5b-40b2-809f-c963b9b58774,Duration:2,Impact:8
+TaskID:f02fe87a-25ab-4e33-beca-b185e6fbab3e,Duration:2,Impact:8
+TaskID:8a275548-3d90-473c-afc4-4050ce706892,Duration:5,Impact:5
+TaskID:4a7ad74e-80ce-4350-ab36-aed91a5c7c4f,Duration:5,Impact:3
+TaskID:31555d22-916d-47ba-b0a4-f63572579f6d,Duration:7,Impact:9
+TaskID:f23a57d7-faf2-4334-9e90-1ac92891b991,Duration:2,Impact:7
+TaskID:5024db30-1938-4442-9bfb-d261f5721e6f,Duration:4,Impact:8
+TaskID:293d3796-1eae-41a2-bd54-887b14461d2a,Duration:3,Impact:5
+TaskID:70dac2af-80da-4158-b7b5-80e23770fd59,Duration:5,Impact:6
+TaskID:d3fa8a5b-48d2-4891-a165-5dbacbb29aee,Duration:6,Impact:7
+TaskID:75723873-a800-4a6a-8fde-934a8cb99c1f,Duration:7,Impact:3
+TaskID:56b61858-fa7a-4c7f-a151-d023bd4af9b8,Duration:2,Impact:5
+TaskID:2d3f2722-ce0a-42fb-9325-8083eb2a2baf,Duration:5,Impact:9
+TaskID:c9d9670c-220e-4d8b-b951-4e198e74ea20,Duration:2,Impact:7
+TaskID:4b7ac313-aa96-4fa0-a8f1-88ca634bfdc7,Duration:8,Impact:9
+TaskID:f84e85c3-75d9-4ea6-b8fb-8132a86699ce,Duration:5,Impact:7
+TaskID:87f8a03a-b66b-4160-9624-4118f8c28b28,Duration:4,Impact:6
+TaskID:b69cd013-ab09-4be3-8f14-7645e038a55a,Duration:6,Impact:10
+TaskID:217de809-40ba-4024-9f04-a2773c98d9b0,Duration:3,Impact:2
+TaskID:81b35aa7-1002-4434-aa45-129c3d048ef7,Duration:2,Impact:7
+TaskID:7abdd32f-a197-4b6f-83f9-0baf9323bf26,Duration:8,Impact:7
+TaskID:80767306-24f6-46c0-8b21-413c2cc05003,Duration:1,Impact:6
+TaskID:26a99e33-8e68-4fb4-8d00-9c662da88269,Duration:6,Impact:1
+TaskID:7a0abdd7-e1e0-4469-891b-e2532cc59897,Duration:7,Impact:1
+TaskID:1e206be8-f8d4-41e4-b082-dd375d5a5e67,Duration:8,Impact:4
+TaskID:1bf1a4cf-86eb-405b-9f2e-b797d0c35277,Duration:8,Impact:1
+TaskID:7d376a46-0078-405e-881c-a21e4c10ae37,Duration:1,Impact:10
+TaskID:aa4a09f3-2893-4870-9fc4-4389e3c3d91d,Duration:5,Impact:6
+TaskID:f4c8637c-2004-422a-9db9-410e6ff03f0e,Duration:4,Impact:9
+
+=======================
+Depot ID: 3
+Mechanic Hours:188
+Maximum Impact:178
+Selected Tasks:
+TaskID:7a22993b-1e5b-40b2-809f-c963b9b58774,Duration:2,Impact:8
+TaskID:f02fe87a-25ab-4e33-beca-b185e6fbab3e,Duration:2,Impact:8
+TaskID:8a275548-3d90-473c-afc4-4050ce706892,Duration:5,Impact:5
+TaskID:4a7ad74e-80ce-4350-ab36-aed91a5c7c4f,Duration:5,Impact:3
+TaskID:31555d22-916d-47ba-b0a4-f63572579f6d,Duration:7,Impact:9
+TaskID:f23a57d7-faf2-4334-9e90-1ac92891b991,Duration:2,Impact:7
+TaskID:5024db30-1938-4442-9bfb-d261f5721e6f,Duration:4,Impact:8
+TaskID:7e3eef96-d34f-429f-87d8-430cf62541cd,Duration:8,Impact:1
+TaskID:293d3796-1eae-41a2-bd54-887b14461d2a,Duration:3,Impact:5
+TaskID:70dac2af-80da-4158-b7b5-80e23770fd59,Duration:5,Impact:6
+TaskID:d3fa8a5b-48d2-4891-a165-5dbacbb29aee,Duration:6,Impact:7
+TaskID:75723873-a800-4a6a-8fde-934a8cb99c1f,Duration:7,Impact:3
+TaskID:12c289dc-ebd1-4827-81e8-763f860ea8d5,Duration:3,Impact:1
+TaskID:56b61858-fa7a-4c7f-a151-d023bd4af9b8,Duration:2,Impact:5
+TaskID:2d3f2722-ce0a-42fb-9325-8083eb2a2baf,Duration:5,Impact:9
+TaskID:c9d9670c-220e-4d8b-b951-4e198e74ea20,Duration:2,Impact:7
+TaskID:4b7ac313-aa96-4fa0-a8f1-88ca634bfdc7,Duration:8,Impact:9
+TaskID:f84e85c3-75d9-4ea6-b8fb-8132a86699ce,Duration:5,Impact:7
+TaskID:87f8a03a-b66b-4160-9624-4118f8c28b28,Duration:4,Impact:6
+TaskID:b69cd013-ab09-4be3-8f14-7645e038a55a,Duration:6,Impact:10
+TaskID:217de809-40ba-4024-9f04-a2773c98d9b0,Duration:3,Impact:2
+TaskID:81b35aa7-1002-4434-aa45-129c3d048ef7,Duration:2,Impact:7
+TaskID:7abdd32f-a197-4b6f-83f9-0baf9323bf26,Duration:8,Impact:7
+TaskID:80767306-24f6-46c0-8b21-413c2cc05003,Duration:1,Impact:6
+TaskID:26a99e33-8e68-4fb4-8d00-9c662da88269,Duration:6,Impact:1
+TaskID:7a0abdd7-e1e0-4469-891b-e2532cc59897,Duration:7,Impact:1
+TaskID:1e206be8-f8d4-41e4-b082-dd375d5a5e67,Duration:8,Impact:4
+TaskID:1bf1a4cf-86eb-405b-9f2e-b797d0c35277,Duration:8,Impact:1
+TaskID:7d376a46-0078-405e-881c-a21e4c10ae37,Duration:1,Impact:10
+TaskID:aa4a09f3-2893-4870-9fc4-4389e3c3d91d,Duration:5,Impact:6
+TaskID:f4c8637c-2004-422a-9db9-410e6ff03f0e,Duration:4,Impact:9
+
+=======================
+Depot ID: 4
+Mechanic Hours:97
+Maximum Impact:166
+Selected Tasks:
+TaskID:7a22993b-1e5b-40b2-809f-c963b9b58774,Duration:2,Impact:8
+TaskID:f02fe87a-25ab-4e33-beca-b185e6fbab3e,Duration:2,Impact:8
+TaskID:8a275548-3d90-473c-afc4-4050ce706892,Duration:5,Impact:5
+TaskID:4a7ad74e-80ce-4350-ab36-aed91a5c7c4f,Duration:5,Impact:3
+TaskID:31555d22-916d-47ba-b0a4-f63572579f6d,Duration:7,Impact:9
+TaskID:f23a57d7-faf2-4334-9e90-1ac92891b991,Duration:2,Impact:7
+TaskID:5024db30-1938-4442-9bfb-d261f5721e6f,Duration:4,Impact:8
+TaskID:293d3796-1eae-41a2-bd54-887b14461d2a,Duration:3,Impact:5
+TaskID:70dac2af-80da-4158-b7b5-80e23770fd59,Duration:5,Impact:6
+TaskID:d3fa8a5b-48d2-4891-a165-5dbacbb29aee,Duration:6,Impact:7
+TaskID:56b61858-fa7a-4c7f-a151-d023bd4af9b8,Duration:2,Impact:5
+TaskID:2d3f2722-ce0a-42fb-9325-8083eb2a2baf,Duration:5,Impact:9
+TaskID:c9d9670c-220e-4d8b-b951-4e198e74ea20,Duration:2,Impact:7
+TaskID:4b7ac313-aa96-4fa0-a8f1-88ca634bfdc7,Duration:8,Impact:9
+TaskID:f84e85c3-75d9-4ea6-b8fb-8132a86699ce,Duration:5,Impact:7
+TaskID:87f8a03a-b66b-4160-9624-4118f8c28b28,Duration:4,Impact:6
+TaskID:b69cd013-ab09-4be3-8f14-7645e038a55a,Duration:6,Impact:10
+TaskID:217de809-40ba-4024-9f04-a2773c98d9b0,Duration:3,Impact:2
+TaskID:81b35aa7-1002-4434-aa45-129c3d048ef7,Duration:2,Impact:7
+TaskID:7abdd32f-a197-4b6f-83f9-0baf9323bf26,Duration:8,Impact:7
+TaskID:80767306-24f6-46c0-8b21-413c2cc05003,Duration:1,Impact:6
+TaskID:7d376a46-0078-405e-881c-a21e4c10ae37,Duration:1,Impact:10
+TaskID:aa4a09f3-2893-4870-9fc4-4389e3c3d91d,Duration:5,Impact:6
+TaskID:f4c8637c-2004-422a-9db9-410e6ff03f0e,Duration:4,Impact:9
+
+=======================
+Depot ID: 5
+Mechanic Hours:164
+Maximum Impact:178
+Selected Tasks:
+TaskID:7a22993b-1e5b-40b2-809f-c963b9b58774,Duration:2,Impact:8
+TaskID:f02fe87a-25ab-4e33-beca-b185e6fbab3e,Duration:2,Impact:8
+TaskID:8a275548-3d90-473c-afc4-4050ce706892,Duration:5,Impact:5
+TaskID:4a7ad74e-80ce-4350-ab36-aed91a5c7c4f,Duration:5,Impact:3
+TaskID:31555d22-916d-47ba-b0a4-f63572579f6d,Duration:7,Impact:9
+TaskID:f23a57d7-faf2-4334-9e90-1ac92891b991,Duration:2,Impact:7
+TaskID:5024db30-1938-4442-9bfb-d261f5721e6f,Duration:4,Impact:8
+TaskID:7e3eef96-d34f-429f-87d8-430cf62541cd,Duration:8,Impact:1
+TaskID:293d3796-1eae-41a2-bd54-887b14461d2a,Duration:3,Impact:5
+TaskID:70dac2af-80da-4158-b7b5-80e23770fd59,Duration:5,Impact:6
+TaskID:d3fa8a5b-48d2-4891-a165-5dbacbb29aee,Duration:6,Impact:7
+TaskID:75723873-a800-4a6a-8fde-934a8cb99c1f,Duration:7,Impact:3
+TaskID:12c289dc-ebd1-4827-81e8-763f860ea8d5,Duration:3,Impact:1
+TaskID:56b61858-fa7a-4c7f-a151-d023bd4af9b8,Duration:2,Impact:5
+TaskID:2d3f2722-ce0a-42fb-9325-8083eb2a2baf,Duration:5,Impact:9
+TaskID:c9d9670c-220e-4d8b-b951-4e198e74ea20,Duration:2,Impact:7
+TaskID:4b7ac313-aa96-4fa0-a8f1-88ca634bfdc7,Duration:8,Impact:9
+TaskID:f84e85c3-75d9-4ea6-b8fb-8132a86699ce,Duration:5,Impact:7
+TaskID:87f8a03a-b66b-4160-9624-4118f8c28b28,Duration:4,Impact:6
+TaskID:b69cd013-ab09-4be3-8f14-7645e038a55a,Duration:6,Impact:10
+TaskID:217de809-40ba-4024-9f04-a2773c98d9b0,Duration:3,Impact:2
+TaskID:81b35aa7-1002-4434-aa45-129c3d048ef7,Duration:2,Impact:7
+TaskID:7abdd32f-a197-4b6f-83f9-0baf9323bf26,Duration:8,Impact:7
+TaskID:80767306-24f6-46c0-8b21-413c2cc05003,Duration:1,Impact:6
+TaskID:26a99e33-8e68-4fb4-8d00-9c662da88269,Duration:6,Impact:1
+TaskID:7a0abdd7-e1e0-4469-891b-e2532cc59897,Duration:7,Impact:1
+TaskID:1e206be8-f8d4-41e4-b082-dd375d5a5e67,Duration:8,Impact:4
+TaskID:1bf1a4cf-86eb-405b-9f2e-b797d0c35277,Duration:8,Impact:1
+TaskID:7d376a46-0078-405e-881c-a21e4c10ae37,Duration:1,Impact:10
+TaskID:aa4a09f3-2893-4870-9fc4-4389e3c3d91d,Duration:5,Impact:6
+TaskID:f4c8637c-2004-422a-9db9-410e6ff03f0e,Duration:4,Impact:9
